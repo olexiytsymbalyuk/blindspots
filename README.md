@@ -18,7 +18,7 @@ Start a new Claude Code session and type `/blindspots --help` for a short guide,
 
 An audit needs a stated purpose and at least 10 rules.
 
-**Dictating works well.** Turn on Claude Code's own dictation with `/voice tap`. Your words are saved as they arrived, you are asked about words that seem misheard, and when you correct yourself, only the final version becomes a rule.
+**You can dictate.** Turn on Claude Code's own dictation with `/voice tap`. Your words are saved as they arrived, you are asked about words that seem misheard, and when you correct yourself, only the final version becomes a rule.
 
 **The charts** are redrawn after every batch of ideas, and Obsidian shows them inside the notes:
 
