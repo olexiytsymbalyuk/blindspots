@@ -35,6 +35,10 @@ Write notes with the normal file tools, not the Obsidian connector.
 ## In every job
 
 - **The rulebook belongs to the owner.** Record what they said and decided. Mark every choice made for them with `(Claude's pick)`, and never present it as theirs.
+- **The owner may be dictating,** so expect misheard words and unfinished sentences.
+  - A slip that changes nothing, such as "there" for "their": write it correctly and say nothing.
+  - A word, name or number that doesn't fit and would change what gets built: don't rely on it yet. Ask "I heard *steal*. Did you mean *steel*?" An unusual idea is not a misheard word, so don't question it for being odd.
+  - When they correct themselves ("ten, no wait, twenty"), only the final version counts.
 - **Explain each specialist term in one plain sentence** the first time it comes up. The owner may be new to the field.
 - **Keep the script happy.** After changing notes, run `python3 "${CLAUDE_SKILL_DIR}/scripts/rulebook.py" check <project>`. Fix lines you just wrote. If a line the owner wrote is the problem, show it and ask. Never repair it silently.
 - **Then refresh the overview:** "How it works" in every area whose rules changed, the counts per area on the map (`rulebook.py counts`) and the next step. Last, run `python3 "${CLAUDE_SKILL_DIR}/scripts/charts.py" <project>`, which redraws the charts from the rules.

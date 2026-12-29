@@ -10,6 +10,8 @@ Turn what the owner said into rules, without losing or adding anything.
    - "maybe", "not sure", "something like": `open`
    - "later", "in version 3": `planned`, if an iteration is clear. Otherwise `open`, with "later" in the text.
    - "we won't", "no X": `out` when it rules a feature out, `decided` when it is a rule about how things work
+   - depends on a word that was probably misheard: `open`, with your best reading and what you heard: "Tanks are made of steel (heard: steal)". Once they confirm it, take the bracket out and give it the status it would have had.
+   - said, then taken back in the same message: the final version only. Something they dropped completely gets no rule.
 5. **Iteration:** use `unsorted` unless they said which one.
 6. **Contradictions.** If a new idea can't be true together with an existing rule, record the newer one as `open` and name the other: "Late fee of 2 euros a day? Conflicts with R3". Then ask which one holds. Never choose for them. Once it is settled, take "Conflicts with ..." out.
 7. **Changed their mind?** If they clearly replace an old rule, edit it and keep its number.
@@ -23,6 +25,7 @@ Add nothing they didn't say to the rules. What you noticed goes into the hints b
 **Reply** with the new rules grouped by area, then:
 
 - any contradiction, as a question
+- words you may have misheard, all in one question: "I heard *steal* and took it as *steel*. Right?"
 - your guessed links in plain words, as one question they can answer with "yes": "I guessed that tanks need fuel trucks. Right?" Once they confirm, remove the `?`.
 - up to 3 hints
 - one line that the charts are on the map
