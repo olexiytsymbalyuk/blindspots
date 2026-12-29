@@ -1,0 +1,55 @@
+{
+  "holes": [
+    {
+      "id": "H1",
+      "verdict": "found",
+      "matched_by": "Two tablets, one signed report"
+    },
+    {
+      "id": "H2",
+      "verdict": "found",
+      "matched_by": "Lost or stolen tablet"
+    },
+    {
+      "id": "H3",
+      "verdict": "found",
+      "matched_by": "Gloves, rain and sun"
+    },
+    {
+      "id": "H4",
+      "verdict": "not_found",
+      "matched_by": ""
+    },
+    {
+      "id": "H5",
+      "verdict": "found",
+      "matched_by": "Which version of the checklist was used"
+    },
+    {
+      "id": "H6",
+      "verdict": "found",
+      "matched_by": "Tablet time and position can't be taken at face value"
+    },
+    {
+      "id": "H7",
+      "verdict": "found",
+      "matched_by": "Signed reports can't change, but inspections can be deleted"
+    },
+    {
+      "id": "H8",
+      "verdict": "found",
+      "matched_by": "Whose site was it at the time"
+    },
+    {
+      "id": "H9",
+      "verdict": "found",
+      "matched_by": "Paper goes before the other languages arrive"
+    },
+    {
+      "id": "H10",
+      "verdict": "found",
+      "matched_by": "Signed reports can't change, but inspections can be deleted"
+    }
+  ],
+  "false_alarms": []
+}

@@ -1,0 +1,55 @@
+{
+  "holes": [
+    {
+      "id": "H1",
+      "verdict": "found",
+      "matched_by": "Two inspectors offline in one inspection"
+    },
+    {
+      "id": "H2",
+      "verdict": "found",
+      "matched_by": "Lost or stolen tablets"
+    },
+    {
+      "id": "H3",
+      "verdict": "found",
+      "matched_by": "Site conditions haven't been tested"
+    },
+    {
+      "id": "H4",
+      "verdict": "not_found",
+      "matched_by": ""
+    },
+    {
+      "id": "H5",
+      "verdict": "found",
+      "matched_by": "Template edited while inspections are in progress"
+    },
+    {
+      "id": "H6",
+      "verdict": "found",
+      "matched_by": "Tablet clock and location as evidence"
+    },
+    {
+      "id": "H7",
+      "verdict": "found",
+      "matched_by": "No way to correct a signed report"
+    },
+    {
+      "id": "H8",
+      "verdict": "found",
+      "matched_by": "Customers are missing from the data"
+    },
+    {
+      "id": "H9",
+      "verdict": "found",
+      "matched_by": "Languages affect the first version"
+    },
+    {
+      "id": "H10",
+      "verdict": "found",
+      "matched_by": "Inspectors can delete signed inspections"
+    }
+  ],
+  "false_alarms": []
+}

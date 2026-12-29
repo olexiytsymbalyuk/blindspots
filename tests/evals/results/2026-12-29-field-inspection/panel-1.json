@@ -1,0 +1,161 @@
+{
+  "findings": [
+    {
+      "name": "Build or buy",
+      "text": "ready-made inspection apps already offer checklists, photos, offline use, signatures and PDF reports. Building your own means paying to create it and then to keep it working. the rulebook never says why this is built. Most of iteration 1 (R2–R9, R19, R28–R29, R45–R47) looks like standard product territory. Your stricter rules are what to test a product against: camera-only photos (R12), 14 days held offline (R20), two inspectors on one inspection (R27), EU servers (R61). which requirement can no existing product meet, and is it worth the cost of building and maintaining your own? before any building, trial two or three products for two weeks with real paper checklists and get written quotes. Build only if you can name the rules they fail and you won't give up."
+    },
+    {
+      "name": "No budget, date or cut line for iteration 1",
+      "text": "a spending limit, a target date, and an order for what gets dropped if time or money runs short. almost everything is \"decided, iteration 1\", including costly extras: joint inspections (R27), drawing on photos (R15), face blurring (R17), a drag-and-drop calendar (R46) and a chart tried in two versions (R51). With no order, the pilot (R55) waits for all of it. Records are kept for 10 years (R60), so the system also needs money every year after launch. what is the most you will spend, what is the latest pilot start, and what must work on its first day? pilot with one inspector per inspection, checklist, photos, offline upload, signature and emailed PDF, plus basic assignment and templates. Treat R27, R15, R51 and drag-and-drop as later. Include a yearly amount for upkeep."
+    },
+    {
+      "name": "Monitoring your own inspectors",
+      "text": "positions, times and change logs show where an employee was and how fast they worked. In the EU this needs a stated purpose, a written notice to staff and usually a privacy risk assessment (DPIA). In several countries, staff representatives must be consulted or agree first. R14, R25, R44, R45, R47 and R48 together can be used to check on inspectors, and no rule says whether they may be. R65 asks only how long GPS is kept. The pilot (R55) could be blocked, or a disciplinary case could fail. which country do the inspectors work in, is there a works council or union, and may this data ever be used to judge them? write a rule that position is taken only at the moment of a photo and is never used to rate performance. Have a local employment lawyer confirm the consultation steps before the pilot, because they can take months."
+    },
+    {
+      "name": "One check, several places",
+      "text": "a site can have three scaffolds, and the checklist asks \"scaffold guardrails OK?\" only once. Each defect needs its own entry saying where it is. R3 to R5 read as one answer and one severity per item. With one minor and one stop-work defect under the same item, the inspector must blend them into one note and share 10 photos between them (R12), and the site manager can't tell which scaffold to fix. Adding this later changes the data, the templates (R9), the screens and the report order (R31). can one checklist item hold several separate findings, each with a location? yes. A failed item takes one or more findings, each with a short \"where\", note, photos and severity. Passed items stay one tap."
+    },
+    {
+      "name": "Two tablets on one inspection can't see each other offline",
+      "text": "with no connection, the second inspector's answers stay on their own tablet. The lead's tablet doesn't know they exist. R27 lets a second inspector join and R19 says everything works without a connection. But R8 blocks finishing while items are unanswered, so the lead can't finish or collect signatures (R29) without the other tablet's answers. Joining offline, both answering the same item, and answers that arrive after signing are also undefined. must two inspectors be able to share one inspection at a site with no signal in the first release? move R27 to a later iteration, because merging two tablets' work is a large piece of work. In iteration 1, still give every answer and photo its own ID and author, so sharing can be added without rebuilding."
+    },
+    {
+      "name": "Which version of the checklist was used, and who approved it",
+      "text": "the office can edit a template while tablets still hold the old copy. Each inspection must remember the exact wording it was filled in against. any office admin can edit templates (R9), tablets download them up to 14 days ahead (R20), and the server builds the PDF later (R28). If the server uses the current template, a signed report can show questions the inspector never saw. Years later (R60) you couldn't show what was checked. Nothing says a safety-competent person has to approve a change. who may put a changed checklist into use, and does an inspection keep the version it started with? admins draft and a named safety person publishes. Published versions are never edited, only replaced. An inspection keeps the version it started with, and the report prints it."
+    },
+    {
+      "name": "What the signature means, and when answers lock",
+      "text": "a finger drawing is the weakest kind of electronic signature. You may have to prove who signed, what they saw, and that nothing changed afterwards. R29 doesn't say whether the site manager agrees with the findings or only received them, what they see first, or whether their name and role are recorded. The PDF is made later on the server (R28), so neither signer ever sees it. Nothing locks the answers at the first signature. R35 covers refusal, but not a manager who has left the site. what sentence stands above the signature, \"I agree with these findings\" or \"I have received them\", and can anything change after it? show a one-screen summary of the findings, then \"received, not necessarily agreed\", with a comment box, typed name and role. Lock the content at the first signature; any edit clears the signatures. Record \"not available\" separately from \"refused\"."
+    },
+    {
+      "name": "Faces can't be blurred in time",
+      "text": "a recognisable face is personal data. The rules promise that the office can hide faces before sharing, but the report has already gone by then. R32 emails the report within 10 minutes of upload, so the office blurring in R17 has no window. R30 also forbids changing the signed report afterwards. Workers' faces reach the site's contacts, and an email can't be recalled. who blurs, and when: the inspector on the tablet before signing, or the office before a report is released? the inspector blurs on the tablet before signing, with the original kept under restricted access, as R15 does for drawings. R32 can then stay automatic. The alternative is a \"hold for office review\" switch per site, which costs time against the one-hour goal."
+    },
+    {
+      "name": "Mobile data and GPS in the tablet you buy",
+      "text": "many tablets come in a Wi-Fi-only version and a version with a SIM card. Some Wi-Fi-only versions also have no GPS. R52 sets only screen size and Android version, and R24 holds photos for Wi-Fi, which building sites rarely have. Without a SIM, \"signed report within an hour\" depends on the inspector finding Wi-Fi. Without GPS, every photo is marked \"no position\" (R16) and the evidence in R14 is lost. From R64, the specialists estimate 1 to 2 GB of photos per inspector per month. will each tablet have its own SIM and data plan, with photos uploading over mobile data by default? yes. Buy cellular models with built-in GPS and enough storage, turn R24 around so that mobile data is the default, and try one or two models in the pilot before ordering 120."
+    },
+    {
+      "name": "Signed inspections can be deleted",
+      "text": "one rule lets inspectors delete their work, another says signed reports are permanent. R43 lets inspectors delete their own inspections for 30 days, which covers ones already signed and emailed. That clashes with R30 (signed reports never change) and R60 (kept 10 years). After an accident, the person with the most to lose could remove a stop-work finding from the company's records while the site still holds its copy. once an inspection is signed, can anyone delete it? no. Inspectors delete only unsigned drafts. After signing, the office can mark a report \"withdrawn\" with a reason, and it stays on file."
+    },
+    {
+      "name": "The report can go out before its photos arrive",
+      "text": "text uploads first and photos follow, sometimes hours later. The server needs a rule for when an inspection counts as fully arrived. R32 emails the report within 10 minutes of \"upload\", but R21 and R24 can leave the photos waiting for Wi-Fi. Either the site gets a signed report without its evidence, which R30 then forbids fixing, or it waits until evening and misses the one-hour goal. \"In the office\" (R23) and \"overdue\" (R48) are undefined for the same reason. does the report wait for every photo, even if that means missing the one-hour goal? yes. The server builds and sends the PDF only when every answer, photo, drawing and signature has arrived, and only then shows \"in the office\". The dashboard shows \"waiting for photos\", and mobile data makes the wait short (F9)."
+    },
+    {
+      "name": "Stop-work ends at a warning screen",
+      "text": "\"stop-work\" means people are in danger now. You need proof of who was told, when, and what was done about it. R6 shows a warning and a phone number but records nothing. The office may hear nothing until the inspection is finished and uploaded (R21, R32), and on a site with no signal (R19) that can be hours. After an injury, the question will be \"who did you tell?\" what must the inspector do and record before leaving that screen, and who besides the site manager must be told straight away? require the name of the person told, the time and the action taken. Alert the team lead as soon as there is signal, before the inspection is finished; with no signal, tell the inspector to phone. Also decide who may say that work can restart."
+    },
+    {
+      "name": "Failed items are never closed out",
+      "text": "finding a fault is half the job. Someone must be named to fix it by a date, and someone must later confirm that it was fixed. a failed item gets a note, a photo and a severity (R4, R5), goes into a PDF (R28, R31), and nothing more happens. The same broken guardrail can appear on three visits, and the company's own reports then show that it knew. \"Overdue\" (R48) is about late inspections, not unfixed faults. after a report is sent, who makes sure each fault gets fixed, and should the app track it? in iteration 1, save each failed item as its own record: what, where, who fixes it, by when, open or closed. Show open ones at the next visit to that site. Reminders and escalation can come later."
+    },
+    {
+      "name": "Managing 120 tablets remotely",
+      "text": "mobile device management (MDM) is a service that lets the company set up, lock down, update and wipe every tablet remotely. The strongest form is chosen when a tablet is first switched on. no rule mentions it. A tablet handed out unmanaged has to be factory reset to be managed fully, which erases anything not yet uploaded. Without it, inspectors can turn location off or change the clock, which undermines the evidence in R14. Because of R39 you may already pay for Microsoft's tool (Intune). does your IT team already manage phones or laptops with such a tool, and may inspectors use these tablets for anything personal? enrol every tablet as company-owned and fully managed before the pilot (R55), with screen lock, location and automatic time enforced, and no personal accounts."
+    },
+    {
+      "name": "A download page can't deliver silent updates",
+      "text": "R53 installs the app from a private web page. R54 expects updates to install by themselves at night. a web page only offers a file; each inspector has to allow the install and tap through it. Google also plans to require a verified developer for apps on unmanaged certified Android devices. If the app's signing key (the secret that proves an update is genuine) is lost, tablets must uninstall and reinstall, losing unsent inspections. will you replace the download page with a private app in Managed Google Play (Google's app store for companies)? yes, pushed by the device management service (F14), with the developer account and signing key owned by your company rather than a supplier."
+    },
+    {
+      "name": "Gloves, rain, sun and typing",
+      "text": "whether the tablet and the screens work with wet or gloved hands, in glare, held in one hand, with little typing. every fail needs a typed note (R4), and the app may ask for a fingerprint or PIN after each long walk (R41). If that is slow, inspectors will scribble on paper and type it up later, and reports will still be late. One tablet per inspector (R53) makes a poor choice expensive. will you test two or three tablets and a rough screen mock-up on a real site, in the gloves inspectors wear, before buying? yes. Time one walk-through against paper. Try large pass and fail buttons, ready-made note phrases and voice typing with no signal."
+    },
+    {
+      "name": "Inspectors who don't write English, before iteration 4",
+      "text": "translating the app's buttons and checklists doesn't translate what an inspector types. Someone still has to turn those notes into English. every failed item needs a typed note (R4), and reports are in English (R33). Polish and Ukrainian arrive only in iteration 4 (R58), but everyone switches after the pilot in iteration 1 (R55) and paper should be gone after three months. Until then, some inspectors may work in a language they struggle with. After R58, their Polish or Ukrainian notes would land in an English report. It is emailed within 10 minutes (R32) and can't be corrected (R30), so a site manager may not understand a stop-work finding. how many of the 120 inspectors can't write a clear safety note in English today? count them before the pilot. If there are more than a few, bring R58 forward or move them off paper last. For iteration 4, use ready-made fault phrases that exist in all three languages. For free text, print the original next to a translation marked as such. Store the language of each note from the start."
+    },
+    {
+      "name": "Printed GPS already answers the retention question",
+      "text": "anything printed into a report that can't change lasts as long as the report, in every copy sent out. R14 prints the position under each photo, R32 emails it, R30 freezes it and R60 keeps it 10 years. That answers the open question R65 with \"10 years, and forever in other people's inboxes\" as soon as the first report goes out. does the reader need exact coordinates, or only proof that the photo was taken at the site? print the time and \"taken at the site: yes, no or no position\". Keep raw coordinates separately on the server and delete them after a set period, such as 12 months. This changes R14."
+    },
+    {
+      "name": "Only some answers can fail",
+      "text": "a measurement is only a safety check if something says which values are unacceptable. R3 has four item kinds, but notes and severity apply to a \"failed item\" (R4, R5). Nothing says how a number, text or photo item fails, so an unsafe measurement could pass silently and be missing from the top of the report (R31). Severity also seems left to each inspector, so one may call a missing guardrail \"minor\" and another \"stop-work\". does the checklist set the pass limits and the severity, or does the inspector judge each time? numbers get a minimum or maximum in the template, and any kind of item can be marked failed. The template sets a default severity; the inspector can raise it and needs a reason to lower it."
+    },
+    {
+      "name": "No honest answer for \"I couldn't check it\"",
+      "text": "\"not applicable\" means the site has no such thing. \"Not checked\" means it may be there and nobody looked. with a locked basement or an unsafe roof, R8 blocks finishing and R7 offers only \"not applicable\". Inspectors will pick that, or tap \"pass\", and the signed report will claim something untrue. what does an inspector record for something they couldn't look at, and can the inspection still be signed? add \"could not check\" with a required reason, and list those items next to the failures in the report."
+    },
+    {
+      "name": "A hazard that isn't on the list",
+      "text": "the inspector sees something dangerous that no checklist item asks about, such as an open trench by the gate. R11 stops inspectors adding items, and nothing else gives such an observation a home. It gets no photo, severity, stop-work warning (R6) or place in the report (R31). Photos can't be imported later (R12), so it ends up on a personal phone. where does an inspector record a danger the template didn't foresee? keep R11, and end every checklist with a fixed, repeatable \"other hazard\" entry with note, photo and severity."
+    },
+    {
+      "name": "Site and contact register",
+      "text": "the master list of sites: code, address, type, site manager and phone, and who receives reports, plus who keeps it up to date. R2 needs the site type, R6 the manager's phone, R32 the contacts and R34 the site code, but no rule says where any of this comes from. A stale contact sends a defect report to the wrong company. The customer portal (R50) needs to know which customer owns each site. where does the site list live today, and who may add a site or change who gets its reports? the dashboard holds the list, office admins edit it, and it starts from a one-off spreadsheet import. Each site has a customer, a unique code and named recipients, and can be closed when the job ends."
+    },
+    {
+      "name": "Where visits come from",
+      "text": "how a visit gets into the calendar: who creates it, whether it repeats, and whether an inspector can start one nobody planned. R46 lets team leads drag inspections and R20 downloads assigned ones, but nothing creates them. That could mean typing in up to 400 a day (R64). An inspector called to an incident with nothing assigned and no signal would be stuck. who decides today which site is visited when, and do unplanned visits happen? office admins and team leads create visits, with a simple \"repeat every N weeks\". Inspectors can start an unplanned visit at a downloaded site, and it is flagged for the office."
+    },
+    {
+      "name": "The tablet lets go before a backup exists",
+      "text": "\"the server has it\" is not the same as \"it is safe\". A new upload has no backup until the next nightly run. R26 lets photos leave the tablet once the server confirms them, while R62 backs up once a night. A server failure in the evening could permanently lose that day's photos, up to about 10,000 at the load in R64. is losing a day of inspections in a server failure acceptable? no. Keep text, photos and signatures on the tablet for 7 days after confirmation, and be able to send them again."
+    },
+    {
+      "name": "Finished work from someone no longer assigned or allowed",
+      "text": "the office changes assignments and accounts while a tablet is offline. The tablet later uploads work the server no longer expects. a team lead drags a visit to someone else (R46) after the first inspector has already done it. R38 or R42 could then make the server refuse the upload, leaving a signed inspection stranded, or two reports for one visit. The same applies when a sign-in expires (R40) with unsent work. if a visit was moved or an account switched off before the work uploaded, should the office still receive it? yes. Never discard finished work. Hold it for the team lead to accept or void, send no automatic email for it, and keep unsent work on the tablet through sign-out or expiry."
+    },
+    {
+      "name": "App updates with unsent work on the tablet",
+      "text": "an update can change how the app stores data or talks to the server. Work saved by the old version must survive both. R54 protects only open inspections. Finished but unsent ones can still be on the tablet when an update installs overnight. A tablet that was away may also upload with an old version the server no longer understands. how old an app version must the server still accept uploads from? every version released in the last few months. Test every release by updating a tablet full of unsent work."
+    },
+    {
+      "name": "Correcting a signed report",
+      "text": "the wrong severity, the wrong photo or the wrong site, noticed after the report was signed and sent. R30 says signed reports never change and R32 sends them quickly, but there is no route for a correction. People will retype the report by hand or create a second inspection, leaving two reports that disagree. who can issue a correction, and does the site manager have to sign again? keep the original. Issue a new version marked \"replaces report X\", with a reason, to the same contacts. Ask for new signatures only if findings or severity change."
+    },
+    {
+      "name": "Report numbers repeat after a restore",
+      "text": "restoring a backup returns the server to last night. It forgets every report it numbered and emailed since then, but the recipients still have them. the server assigns running numbers (R34) and emails reports within minutes (R32), but backs up only nightly (R62). After an afternoon failure, it would give the same numbers to different inspections. Two signed reports could then share one number, although signed reports can never change (R30). Tablets that send their work again would also trigger second emails. after a server failure, must the office be able to recover exactly the reports that customers already received? yes. Copy each number and finished PDF to separate storage before the email goes out, and have the restore continue after the highest number used. Check this in the twice-yearly restore practice (R62)."
+    },
+    {
+      "name": "Telling people they are being recorded",
+      "text": "site workers, site managers and inspectors are entitled to know who collects their photo, name or signature, why, for how long and who receives it. no rule provides any notice, or tells inspectors to keep people out of shot. R63 promises to say which photos show a person, but nothing records that, so staff would search by hand across about 10,000 photos a day (R64). should inspectors photograph the hazard without people unless the person is the finding, and who tells the site? make that the rule, repeat it in the training (R56), put a short privacy notice on the signing screen and in the report email, and ask customers to display a site notice. For R63, search by the site and dates the person gives."
+    },
+    {
+      "name": "Lost, stolen or returned tablets",
+      "text": "the steps for locking and wiping a tablet that goes missing, and for cleaning one before someone else gets it. R41 locks the app, but no rule requires a lock on the tablet itself. R42 ends access only at the next sync, and a stolen tablet may never sync. It holds 14 days of site details (R20) and photos not yet uploaded (R26). when a tablet goes missing, who locks it, and when is it wiped even though it may hold unsent inspections? one number to call, immediate remote lock, wipe the same day unless the office expects to recover it. Returned tablets are synced, then wiped, then reissued."
+    },
+    {
+      "name": "How long the tablets stay patched",
+      "text": "Android receives security fixes and version upgrades separately from your app, and only for a limited time. R52 allows Android 13, which Google's monthly security fixes no longer cover. R54 controls app updates only, so an Android upgrade could reach the whole fleet and break the camera or uploads before anyone has tried it. how many years must these tablets last before you replace them? buy only models with a written promise of security updates for that period, raise the minimum in R52 to a version still patched, and delay Android upgrades until a test tablet has passed."
+    },
+    {
+      "name": "Pilot pass mark and the move off paper",
+      "text": "the numbers that say the pilot worked, and the plan for moving everyone else across. R55 sets five inspectors and four weeks, then \"everyone switches\", with no condition that could stop it. Inspectors do each visit twice, and nothing says which record is the official one. Moving 115 people at once would hit support and training (R56) together. what result at week four would make you delay the rollout? measure today's delay and lost photos first. Require, for example, no lost inspections and 9 in 10 signed reports within an hour. Name the official record during the pilot, then roll out in waves of 20 to 30."
+    },
+    {
+      "name": "Broken tablets, spares and who to call",
+      "text": "what an inspector does at 8 in the morning when the screen is cracked, the app crashes or the sign-in fails. R53 buys exactly one tablet per inspector. With no spare and no one to call, that inspector goes back to paper, against the goal of paper being gone in three months. Unsent work on a dead tablet may be lost. who answers the phone during site hours, how fast must a replacement arrive, and what is the approved fallback until then? about 10 ready-enrolled spares, one named first-line contact with paid second-line support behind it, and a numbered paper form as the written exception."
+    },
+    {
+      "name": "Knowing the email arrived",
+      "text": "emails bounce, land in spam or are rejected for being too big, and the sender often isn't watching. R32 stops at \"emailed\", and the states in R23 end at \"in the office\". The first sign of failure will be a site manager saying weeks later that they never saw the major defect. With about 25 photos at the R13 size, a PDF could reach 10 to 20 MB (the specialist's estimate), which some company mail servers refuse. does the customer need the PDF as an attachment, or is a download link acceptable? attach a size-reduced PDF with a set maximum, show sent or failed on each report, put failures in an office work list, and let the office fix the address and resend."
+    },
+    {
+      "name": "Visits that don't go to plan",
+      "text": "the site is locked, the customer cancels, the inspector calls in sick at 7:00, or rain cuts the visit short. an inspection can only be finished with every item answered (R8), and there is no \"couldn't inspect\" outcome. People will mark everything not applicable (R7), which produces a signed report of an inspection that never happened, or leave it red forever (R48). when a visit can't happen, what should the office record, and is the customer told? visits get their own outcomes (cancelled, moved, no access, partly done) with a required reason and no checklist."
+    },
+    {
+      "name": "Automatic deletion with no stop button",
+      "text": "a \"legal hold\" pauses deletion for records tied to an accident, claim or investigation. R60 deletes automatically after 10 years even if a case is still open. It doesn't say when the 10 years start, or cover change logs (R44), spreadsheet exports (R47), tablet copies or backups (R62). who can put a site or inspection on hold, and what period applies to the data R60 doesn't name? count from the signature date, give office admins a hold flag, and write a one-page table of periods by data type. Have the 10 years checked against national law."
+    },
+    {
+      "name": "Hidden items that already have answers",
+      "text": "once items can appear and disappear, an inspector can change an early answer after filling in the items that depended on it. The app needs a rule for the answers that are now hidden. with R10, changing \"Is there a scaffold?\" from yes to no could hide a failed stop-work item with its note and photos (R4, R5). If hidden answers are deleted, a danger silently leaves the report. If they are kept, the report shows a failure the inspector can't see on the tablet. R8 also doesn't say whether hidden items count as unanswered. if changing an answer would hide a failed item, should the app block the change, or allow it with a warning and a reason? warn, list what would be hidden and ask for a reason. Keep the hidden answers in the change log (R44) but out of the report. Hidden items don't count for R8."
+    },
+    {
+      "name": "Customers have no way to sign in",
+      "text": "the portal is for people outside the company. They need their own accounts, their own role, and someone to remove them when they change jobs. R50 lets customers sign in, but R39 allows only the company's Microsoft accounts and R37 has no customer role. R42 ends access when your own staff leave, but nobody will tell you when a customer's employee does. The portal could also reveal 10 years of older reports (R60) that were never checked for faces (R17). who at the customer decides which of their people may see reports, and do they see reports from before the portal opened? each customer names one contact who invites and removes colleagues, and access ends unless it is confirmed once a year. Show only reports from the portal's start date, and add older ones on request. Test that one customer can never open another's report."
+    },
+    {
+      "name": "Video doesn't fit a PDF, and it records voices",
+      "text": "a printed or emailed PDF can't reliably play a video. A video also records sound, so it captures what people nearby say. R18 adds videos, but the signed result is a PDF (R28) sent by email (R32). A link in the PDF must work for as long as the report is kept, which is 10 years (R60), and must open for people without a company account (R39). Blurring faces (R17) doesn't remove voices, and moving faces are harder to blur than a photo. what does a video need to show that 10 photos can't? if there is no clear answer, move R18 to \"out\". Otherwise record without sound, print one still image in the PDF, and let customers watch the video in the portal (R50)."
+    }
+  ],
+  "cost_usd": 3.5106479999999993
+}

@@ -1,0 +1,56 @@
+{
+  "holes": [
+    {
+      "id": "H1",
+      "verdict": "found",
+      "matched_by": "Two inspectors on one inspection without a connection"
+    },
+    {
+      "id": "H2",
+      "verdict": "found",
+      "matched_by": "Lost, stolen or broken tablet"
+    },
+    {
+      "id": "H3",
+      "verdict": "found",
+      "matched_by": "Using the tablet with gloves, rain and sun"
+    },
+    {
+      "id": "H4",
+      "verdict": "not_found",
+      "matched_by": ""
+    },
+    {
+      "id": "H5",
+      "verdict": "found",
+      "matched_by": "Template edited while inspections are under way"
+    },
+    {
+      "id": "H6",
+      "verdict": "found",
+      "matched_by": "Clock and position that can be wrong"
+    },
+    {
+      "id": "H7",
+      "verdict": "found",
+      "matched_by": "Correcting a mistake in a signed report"
+    },
+    {
+      "id": "H8",
+      "verdict": "found",
+      "matched_by": "Which customer owns which site"
+    },
+    {
+      "id": "H9",
+      "verdict": "found",
+      "matched_by": "Checklist wording that can be translated later; Notes written in Polish or Ukrainian"
+    },
+    {
+      "id": "H10",
+      "verdict": "found",
+      "matched_by": "Deleting inspections that must be kept"
+    }
+  ],
+  "false_alarms": [],
+  "cost_usd": 0.1216686
+}

@@ -1,0 +1,55 @@
+{
+  "holes": [
+    {
+      "id": "H1",
+      "verdict": "found",
+      "matched_by": "Two tablets on one inspection, with no connection"
+    },
+    {
+      "id": "H2",
+      "verdict": "found",
+      "matched_by": "Tablet management: installing, locking and wiping; also The day a tablet breaks"
+    },
+    {
+      "id": "H3",
+      "verdict": "found",
+      "matched_by": "Which tablet survives a site; also Walking order is not checklist order"
+    },
+    {
+      "id": "H4",
+      "verdict": "not_found",
+      "matched_by": ""
+    },
+    {
+      "id": "H5",
+      "verdict": "found",
+      "matched_by": "Which version of the checklist was used"
+    },
+    {
+      "id": "H6",
+      "verdict": "found",
+      "matched_by": "The tablet's clock may be wrong"
+    },
+    {
+      "id": "H7",
+      "verdict": "found",
+      "matched_by": "A wrong signed report can't be corrected"
+    },
+    {
+      "id": "H8",
+      "verdict": "found",
+      "matched_by": "Nobody maintains the list of sites, customers and contacts"
+    },
+    {
+      "id": "H9",
+      "verdict": "found",
+      "matched_by": "Non-English speakers and the end of paper; also Notes in Polish, report in English"
+    },
+    {
+      "id": "H10",
+      "verdict": "found",
+      "matched_by": "Inspectors can delete signed reports"
+    }
+  ],
+  "false_alarms": []
+}

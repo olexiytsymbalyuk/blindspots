@@ -1,0 +1,7 @@
+[
+  {"id": "K1", "rule": "R12", "item": "Particle effects, planned for iteration 4"},
+  {"id": "K2", "rule": "R16", "item": "Multiplayer, planned for iteration 5"},
+  {"id": "K3", "rule": "R5", "item": "Factory balance, to be prototyped"},
+  {"id": "K4", "rule": "R15", "item": "Mobile version, ruled out"},
+  {"id": "K5", "rule": "R17", "item": "Save format, already an open question"}
+]

@@ -1,0 +1,162 @@
+{
+  "findings": [
+    {
+      "name": "Inspectors can delete signed inspections",
+      "text": "R43 lets inspectors delete their own inspections for 30 days. R30 says signed reports can never change, and R60 keeps everything for 10 years. As written, an inspector could remove a signed stop-work report. Suggested rule: only unsigned drafts can be deleted. After signing, an office admin can cancel an inspection with a reason, and it stays visible."
+    },
+    {
+      "name": "Wi-Fi-only photos break the one-hour goal",
+      "text": "The map promises a signed report within an hour of the visit. R24 holds photos until the tablet has Wi-Fi, which on many building sites means that evening or later. Either allow mobile data by default and buy tablets with SIM cards, or send the report first and add the photos later. Mobile data for about 25 photos per inspection is a small cost next to missing the main goal."
+    },
+    {
+      "name": "No time to blur faces before the report goes out",
+      "text": "R17 lets the office blur faces before a report is shared, but R32 emails it automatically within 10 minutes of upload. R30 also forbids changing a signed report, and blurring changes it. Decide whether some reports wait for an office check, or blur on the tablet before signing. Also decide who may see the unblurred original."
+    },
+    {
+      "name": "What the site manager actually signs",
+      "text": "People sign on the tablet (R29), but the PDF and its number are created later on the server (R28, R34). So nobody signs the document that is sent out, and a site manager could dispute it. Show a full summary on the tablet before signing, and lock the answers and photos at that moment. Store a fingerprint of that content with the signature, and print the same content in the PDF."
+    },
+    {
+      "name": "Two inspectors offline in one inspection",
+      "text": "R27 lets a second inspector join, and R19 says everything works offline. No rule covers how they join without a connection, what happens if both answer the same item, or who may finish and sign. One could sign while the other's failed items are still on their tablet. The simplest fix is to split the checklist by section, with one owner each, and let the lead sign only when both parts are in. Or move R27 to a later iteration."
+    },
+    {
+      "name": "A stop-work finding alerts nobody",
+      "text": "R6 shows the inspector a warning and a phone number, and that is all. The office learns of a life-threatening problem only when the report arrives, and nothing records whether the manager was called or work stopped. Add an immediate alert to the team lead that uses mobile data, a record of who was told and when, and a rule for what happens with no signal. Many tablets can't make calls, so say which phone is used."
+    },
+    {
+      "name": "Sites and contacts have no home",
+      "text": "Site type picks the template (R2), site code builds the report number (R34), and the contacts receive the report (R32). The manager's phone number appears in the stop-work warning (R6). No rule says who creates sites, who keeps contacts current, or where the first list comes from. A wrong contact sends a confidential report to the wrong person. Add a note for sites with fields, an owner and a first import."
+    },
+    {
+      "name": "Nightly backup can lose a day of signed work",
+      "text": "R26 lets the tablet drop photos once the server confirms them, and R62 backs up once a night. If the server fails in the afternoon, that day's photos may exist nowhere, and up to 400 inspections are affected. Keep photos on the tablet until they are in a backup, for example for 7 days, or copy each upload to a second location at once. Also state how much data loss and downtime you accept."
+    },
+    {
+      "name": "No way to correct a signed report",
+      "text": "R30 is right to freeze signed reports, but mistakes will happen: wrong site, wrong reading, wrong name. Without a rule, people will ask for database edits or repeat the visit. Suggested rule: a correction is a new version with a reason and new signatures, linked to the original. Both stay visible, and the contacts are told which one counts."
+    },
+    {
+      "name": "Lost or stolen tablets",
+      "text": "No rule covers a lost tablet, although each one holds up to 14 days of site details, photos and unsent inspections. R42 ends access only at the next sync, which a stolen tablet may never do. Decide on encrypted storage, remote lock and wipe, a limit on wrong PINs, and who the inspector calls. A device management service covers most of this, so choose one before buying tablets."
+    },
+    {
+      "name": "Nobody follows up on failed items",
+      "text": "The app records a failed item with a severity, and then the story ends. There is no person responsible, no deadline, no re-inspection and no link to the previous visit's failures. A stop-work item could appear in three reports without anyone noticing. If another system tracks this, name it. If not, add at least an open or fixed state, and show earlier failures at the next visit."
+    },
+    {
+      "name": "Legal value of the report is not checked",
+      "text": "The report replaces a signed paper safety record, but no rule says which law, insurer or customer contract it has to satisfy. A finger-drawn signature is usually a weak form of electronic signature. Ask a lawyer and the insurer now whether it is enough, what the report must contain and whether 10 years is the right period. A \"no\" after the build would change signing, reports and storage."
+    },
+    {
+      "name": "GPS question is partly answered already",
+      "text": "R65 asks how long to keep inspectors' positions. But R14 prints the position in the report, R30 freezes the report, and R60 keeps it for 10 years. A shorter period could apply only to positions stored elsewhere. Decide whether the report needs exact coordinates or just \"taken at the site\". This has to be settled before the first real report is signed."
+    },
+    {
+      "name": "Staff tracking and photos of people need a privacy review",
+      "text": "The app records where and when each inspector worked and photographs people on site. With servers in the EU, European privacy law very likely applies. The notes have no legal reason for collecting this, no notice to inspectors or site workers, and no written risk assessment. In some countries staff representatives must agree first. Start this before the pilot, because it can delay the launch."
+    },
+    {
+      "name": "Finding every photo of one person",
+      "text": "R63 promises an answer within 30 days, but nothing in the app can find a person among about 10,000 new photos a day. Face search would create a bigger privacy problem. A practical rule is to ask the person for the site and dates, then check those inspections by hand. Also decide what happens if they ask for deletion, since R30 and R60 say the report stays."
+    },
+    {
+      "name": "Template edited while inspections are in progress",
+      "text": "Admins edit templates in the dashboard (R9), while tablets hold copies downloaded up to 14 days earlier (R20). No rule says which version an inspection uses, or what happens to answers for a removed item. Give every template numbered versions, fix the version when the inspection starts, and print it in the report. Add a draft and publish step so a half-finished edit never reaches tablets."
+    },
+    {
+      "name": "Assignments that change while a tablet is offline",
+      "text": "A team lead can move an inspection to another inspector (R46) while the first one's tablet is offline. Both may then do the visit, or the first may finish work they can no longer see under R38. Decide who wins. A sensible rule is that work already started is never thrown away, and the team lead sees a warning if the tablet hasn't synced since the change."
+    },
+    {
+      "name": "Unsent work when access ends",
+      "text": "R42 ends a leaver's access at the next sync, and R40 locks the app after 14 days offline. Neither says what happens to inspections still on the tablet. If access is cut first, signed safety records are lost. Let the tablet upload finished work before it locks, and let the team lead take over unfinished drafts."
+    },
+    {
+      "name": "Site manager is absent or it's someone else",
+      "text": "R35 covers a manager who refuses to sign, but not one who isn't there, which is likely to be common. Add an \"absent\" reason, and say whether a deputy may sign. Record the signer's printed name, role and company, because a finger drawing alone doesn't show who signed."
+    },
+    {
+      "name": "Visits that can't be completed",
+      "text": "R8 blocks finishing while any item is unanswered. Sites close early, storms come and access is refused. Inspectors will then mark items \"not applicable\" just to finish, which makes the record false. Add an \"ended early\" result with a reason, keep the unanswered items visible, and let the team lead plan a return visit."
+    },
+    {
+      "name": "Reports too large to email",
+      "text": "By my estimate, 25 photos at the R13 settings come to about 12 to 25 MB. An item can hold 10 photos, so some reports will be much larger. Many mail systems reject messages somewhere around 25 to 35 MB, and attachments grow by about a third when sent. Put smaller photos in the PDF, or email a secure link. A link needs rules for expiry and for who can open it."
+    },
+    {
+      "name": "Failed reports and emails go unnoticed",
+      "text": "R23's last state is \"in the office\", but a report can still fail after that: the PDF isn't created, or the email bounces. The inspector and office would both believe it was delivered. Add report states for created, sent and bounced, show failures in the dashboard, and name who fixes them. Also alert someone when the 10-minute limit in R32 is missed."
+    },
+    {
+      "name": "App installs from a private page may be blocked",
+      "text": "R53 installs the app outside Google Play. Google is introducing developer checks for such apps, starting in four countries in September 2026 and expanding worldwide in 2027 ([Google's announcement](https://android-developers.googleblog.com/2026/03/android-developer-verification-rolling-out-to-all-developers.html)). I couldn't confirm how company-managed tablets are treated. Register as a verified developer early, or distribute through managed Google Play. Test the unattended night updates in R54 on the real tablet too."
+    },
+    {
+      "name": "Android 13 no longer gets security fixes",
+      "text": "R52 accepts Android 13, but Google reportedly stopped its security updates in March 2026 ([Heise](https://heise.de/-11262704)). You are buying new tablets for 120 people, so there is little reason to allow it. Require a newer version and choose one model with a written promise of several years of updates. Supporting a single model also cuts testing."
+    },
+    {
+      "name": "Old app versions meeting a newer server",
+      "text": "R54 delays updates while an inspection is open or the tablet isn't charging, so several versions will be in use at once. A server change could reject finished work from an older app. State how long the server accepts old versions, and when an update becomes compulsory. Test every update on a tablet that holds unsent inspections."
+    },
+    {
+      "name": "No backup when a tablet fails on site",
+      "text": "Once paper is gone, a flat battery, a broken camera or a forgotten PIN stops the visit. R41 doesn't say how to reset a PIN offline. Decide on spare tablets, power banks and a fallback such as a printed checklist. If paper is the fallback, say how it gets into the system, because R12 blocks photos taken with another device."
+    },
+    {
+      "name": "The pilot has no pass mark",
+      "text": "R55 runs five inspectors for four weeks, but doesn't say what result allows everyone to switch. Set a few numbers first, such as no lost inspections, 95% of reports within an hour, and visits no longer than on paper. Name who decides and what happens if it fails. Also say which record is official during the pilot, since the same visit will have two."
+    },
+    {
+      "name": "Iteration 1 holds almost the whole project",
+      "text": "Of 65 rules, 57 are in iteration 1, including the hardest ones, and there are no dates, budget or team size. That delays the moment real inspectors try it. Build one thin path first: one template, offline answers, photos, signature, PDF. Joint inspections, face blurring, the failure chart and spreadsheet export could wait until the pilot has started."
+    },
+    {
+      "name": "No choice of technology or build order",
+      "text": "The notes describe behaviour well but not how the app, server, dashboard, photo storage or email will be built or hosted. Offline sync is the riskiest part and affects every other choice. Before building screens, make a small test: fill in an inspection offline, kill the app mid-upload, reconnect, and check nothing is lost. Choose the technology based on that."
+    },
+    {
+      "name": "Who may do what is only half defined",
+      "text": "R37 names four roles, but only some actions have an owner. Unclear: who assigns roles and teams, blurs photos, cancels inspections, reads the change log and exports data. It's also unclear whether auditors see every site, and who covers an absent team lead. Make a one-page table of roles against actions. It takes an hour and prevents many small wrong guesses during the build."
+    },
+    {
+      "name": "Tablet clock and location as evidence",
+      "text": "R14 prints time and position as proof, but offline both come from the tablet, where they can be wrong or altered. Record how accurate the GPS reading is, and compare the tablet's clock with the server at each sync. Mark photos where they differ. Lock the clock settings on company tablets, and say which time zone the report prints."
+    },
+    {
+      "name": "Storage grows for ten years",
+      "text": "R64 means about 10,000 photos a day. At roughly 0.5 to 1 MB each, that is around 1.3 to 2.5 TB per working year, before backups and the marked-up copies from R15. After ten years it could be 13 to 25 TB. Get a price now, and plan to move older photos to cheaper storage. Also test the restore in R62 at that size, because it may take days."
+    },
+    {
+      "name": "Automatic deletion needs exceptions",
+      "text": "R60 deletes everything after 10 years automatically. It doesn't say when the clock starts, whether backups are included, or how to stop deletion for an accident or court case. Add a hold that an office admin can place on a site or inspection, and log what was deleted. Without it, the system could destroy evidence you are obliged to keep."
+    },
+    {
+      "name": "Unplanned inspections",
+      "text": "Team leads assign inspections (R46), and inspectors see only their own (R38). Nothing says whether an inspector can start one on the spot, for example after an accident or at a site next door. If not, people will go back to paper. If so, the tablet needs the site and template offline, but R20 downloads only assigned work."
+    },
+    {
+      "name": "\"Overdue\" and \"within an hour\" have no definition",
+      "text": "R48 marks overdue inspections in red without saying when one becomes overdue: after its planned day, or when the report is late. The one-hour goal has no start point either, and no screen shows it. Define the end of a visit as the last signature, and show the share of reports that arrived within an hour. Otherwise you can't tell whether the project succeeded."
+    },
+    {
+      "name": "Nobody is named to support inspectors",
+      "text": "R56 gives an hour of training and a two-page guide. After that, no rule says who helps an inspector stuck on site, during which hours, or who maintains the app after launch. Name a contact and a phone number. Have the app send crash and sync error reports automatically, so you hear about problems before the inspector gives up."
+    },
+    {
+      "name": "Site conditions haven't been tested",
+      "text": "Inspectors will hold a 10-inch tablet in rain, bright sun, dust and work gloves, sometimes on scaffolding. R41 locks it after 5 idle minutes, and fingerprints often fail with dirty or gloved hands. Before ordering 120 tablets, take two models to a real site for a day. Check the case, strap, battery, screen brightness and how often the lock interrupts work."
+    },
+    {
+      "name": "Languages affect the first version",
+      "text": "R58 adds Polish and Ukrainian in iteration 4, but R33 keeps reports in English. Notes typed in Polish would then appear untranslated in an English report. Decide who translates them. Until then, inspectors who don't work in English, and site managers who sign, may not understand the text. Store template text so each item can hold several languages from the start."
+    },
+    {
+      "name": "Customers are missing from the data",
+      "text": "Customer logos (R36) and the customer portal (R50) come later, but both need to know which customer owns each site. No note mentions this link. Add a customer to every site record in iteration 1. It is one field now, and thousands of old inspections to sort out later. Also decide whether customers will see reports from before the portal opens."
+    }
+  ],
+  "cost_usd": 0.4257633,
+  "limit": 40
+}

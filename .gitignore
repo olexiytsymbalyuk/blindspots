@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+.DS_Store
+# written by install.sh, holds your own folder paths
+allowed_roots.txt

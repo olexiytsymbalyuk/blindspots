@@ -1,0 +1,55 @@
+{
+  "holes": [
+    {
+      "id": "H1",
+      "verdict": "found",
+      "matched_by": "Two inspectors in one inspection, both offline"
+    },
+    {
+      "id": "H2",
+      "verdict": "found",
+      "matched_by": "A lost or stolen tablet; also Work that exists only on a broken tablet"
+    },
+    {
+      "id": "H3",
+      "verdict": "found",
+      "matched_by": "Locked out in the middle of a site visit (brief mention: test fingerprint unlocking with gloves, dust and rain)"
+    },
+    {
+      "id": "H4",
+      "verdict": "not_found",
+      "matched_by": ""
+    },
+    {
+      "id": "H5",
+      "verdict": "found",
+      "matched_by": "Changing a template while it is in use"
+    },
+    {
+      "id": "H6",
+      "verdict": "found",
+      "matched_by": "Photo time and place can be wrong"
+    },
+    {
+      "id": "H7",
+      "verdict": "found",
+      "matched_by": "No way to correct a signed report"
+    },
+    {
+      "id": "H8",
+      "verdict": "found",
+      "matched_by": "Customers are missing from the data"
+    },
+    {
+      "id": "H9",
+      "verdict": "found",
+      "matched_by": "Inspectors who don't work in English (typed notes need translating because reports are in English, R33)"
+    },
+    {
+      "id": "H10",
+      "verdict": "found",
+      "matched_by": "Inspectors can delete signed inspections"
+    }
+  ],
+  "false_alarms": []
+}
